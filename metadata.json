@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Editor",
+  "description": "Advanced AI-powered video and photo editor inspired by CapCut and VN, with multi-track timeline, visual effects, and smart tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
